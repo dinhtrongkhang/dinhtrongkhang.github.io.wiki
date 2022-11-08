@@ -1,4 +1,4 @@
-1. Optimistic vs Pessimistic update là gì? Cho ví dụ
+# Optimistic vs Pessimistic update là gì? Cho ví dụ
 
 - Optimistic UI Update là cái gì?
 
